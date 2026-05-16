@@ -107,5 +107,5 @@ Modelist is commercial software. Binaries distributed via this repository are li
 ---
 
 <p align="center">
-  Made by <a href="https://github.com/PeteMinus">Peter Pohar</a> · <a href="https://modelist.app">modelist.app</a>
+  <a href="https://modelist.app">modelist.app</a>
 </p>
